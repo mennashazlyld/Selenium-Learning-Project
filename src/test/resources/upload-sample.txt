@@ -1,0 +1,1 @@
+This is a sample file used by UploadDownloadTest to practise file upload with Selenium.
